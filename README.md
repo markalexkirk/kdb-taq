@@ -2,6 +2,8 @@
 
 kdb-taq is a tool for processing and analyzing historical NYSE Daily TAQ (Trade and Quote) data using kdb+/q. This repository contains scripts and utilities to parse, load, and query TAQ datasets efficiently.
 
+It is debatable that kdb-taq will continue to work by the time I'm done with it, but that's OK because we're only here to practise with git. The real software will still be where it always was, happily.
+
 ## Prerequisites
 
 - [kdb+](https://kx.com/kdb-personal-edition-download/) installed on your machine
